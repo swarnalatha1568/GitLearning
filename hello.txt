@@ -3,7 +3,7 @@ This is my first Git repository.
 
 new changes
 
-Learning Git is fun!
+Learning Git from Company Training.
 Git is powerful.
 
 This line was added in feature-session3.
