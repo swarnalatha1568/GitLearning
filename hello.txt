@@ -3,7 +3,11 @@ This is my first Git repository.
 
 new changes
 
+<<<<<<< HEAD
 Learning Git from Company Training.
+=======
+Learning Git from ChatGPT.
+>>>>>>> feature-conflict
 Git is powerful.
 
 This line was added in feature-session3.
